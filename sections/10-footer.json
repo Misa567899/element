@@ -1,0 +1,223 @@
+{
+  "title": "Fitness App - Footer Section",
+  "type": "section",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "ft1a2b3",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": { "unit": "px", "size": 1200 },
+        "padding": { "unit": "px", "top": "80", "right": "30", "bottom": "40", "left": "30", "isLinked": false },
+        "background_background": "classic",
+        "background_color": "#1A1A2E"
+      },
+      "elements": [
+        {
+          "id": "ft4c5d6",
+          "elType": "column",
+          "settings": { "_column_size": 30 },
+          "elements": [
+            {
+              "id": "ft7e8f9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "FitLife",
+                "header_size": "h3",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": { "unit": "px", "size": 28 },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "ftg1h2i",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Transform your body, transform your life. The all-in-one fitness app for everyone.</p>",
+                "text_color": "rgba(255, 255, 255, 0.6)",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": { "unit": "px", "size": 15 },
+                "typography_line_height": { "unit": "em", "size": 1.7 },
+                "padding": { "unit": "px", "top": "15", "right": "0", "bottom": "20", "left": "0", "isLinked": false }
+              }
+            },
+            {
+              "id": "ftj3k4l",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; margin-right: 15px; font-size: 18px;\"><i class=\"fab fa-facebook-f\"></i></a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; margin-right: 15px; font-size: 18px;\"><i class=\"fab fa-twitter\"></i></a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; margin-right: 15px; font-size: 18px;\"><i class=\"fab fa-instagram\"></i></a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; font-size: 18px;\"><i class=\"fab fa-youtube\"></i></a></p>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ftm5n6o",
+          "elType": "column",
+          "settings": { "_column_size": 17 },
+          "elements": [
+            {
+              "id": "ftp7q8r",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Product",
+                "header_size": "h5",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": { "unit": "px", "size": 16 },
+                "typography_font_weight": "600",
+                "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "15", "left": "0", "isLinked": false }
+              }
+            },
+            {
+              "id": "fts9t1u",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Features</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Pricing</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Workouts</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Download</a></p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ftv2w3x",
+          "elType": "column",
+          "settings": { "_column_size": 17 },
+          "elements": [
+            {
+              "id": "fty4z5a",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Company",
+                "header_size": "h5",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": { "unit": "px", "size": 16 },
+                "typography_font_weight": "600",
+                "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "15", "left": "0", "isLinked": false }
+              }
+            },
+            {
+              "id": "ftb6c7d",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">About Us</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Careers</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Blog</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Press</a></p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fte8f9g",
+          "elType": "column",
+          "settings": { "_column_size": 17 },
+          "elements": [
+            {
+              "id": "fth1i2j",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Support",
+                "header_size": "h5",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": { "unit": "px", "size": 16 },
+                "typography_font_weight": "600",
+                "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "15", "left": "0", "isLinked": false }
+              }
+            },
+            {
+              "id": "ftk3l4m",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Help Center</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Contact</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Privacy Policy</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Terms of Service</a></p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ftn5o6p",
+          "elType": "column",
+          "settings": { "_column_size": 19 },
+          "elements": [
+            {
+              "id": "ftq7r8s",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Get the App",
+                "header_size": "h5",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": { "unit": "px", "size": 16 },
+                "typography_font_weight": "600",
+                "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "15", "left": "0", "isLinked": false }
+              }
+            },
+            {
+              "id": "ftt9u1v",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">iOS App Store</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Google Play</a></p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ftw2x3y",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": { "unit": "px", "size": 1200 },
+        "padding": { "unit": "px", "top": "30", "right": "30", "bottom": "30", "left": "30", "isLinked": false },
+        "background_background": "classic",
+        "background_color": "#1A1A2E",
+        "border_border": "solid",
+        "border_width": { "unit": "px", "top": "1", "right": "0", "bottom": "0", "left": "0", "isLinked": false },
+        "border_color": "rgba(255, 255, 255, 0.1)"
+      },
+      "elements": [
+        {
+          "id": "ftz4a5b",
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "id": "fuc6d7e",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align: center; font-family: Inter; font-size: 14px; color: rgba(255, 255, 255, 0.4);\">&copy; 2024 FitLife. All rights reserved.</p>"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

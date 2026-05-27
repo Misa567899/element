@@ -1,0 +1,94 @@
+{
+  "title": "Fitness App - Final CTA Section",
+  "type": "section",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "ct1a2b3",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": { "unit": "px", "size": 900 },
+        "padding": { "unit": "px", "top": "100", "right": "30", "bottom": "100", "left": "30", "isLinked": false },
+        "background_background": "gradient",
+        "background_color": "#00D084",
+        "background_color_b": "#00B371",
+        "background_gradient_angle": { "unit": "deg", "size": 135 },
+        "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+      },
+      "elements": [
+        {
+          "id": "ct4c5d6",
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "id": "ct7e8f9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Ready to Start Your Fitness Journey?",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": { "unit": "px", "size": 42 },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "ctg1h2i",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Download the app today and get your first month of Pro features free. Join millions of users who are already transforming their lives.</p>",
+                "align": "center",
+                "text_color": "rgba(255, 255, 255, 0.9)",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": { "unit": "px", "size": 18 },
+                "typography_line_height": { "unit": "em", "size": 1.7 },
+                "padding": { "unit": "px", "top": "20", "right": "80", "bottom": "35", "left": "80", "isLinked": false }
+              }
+            },
+            {
+              "id": "ctj3k4l",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Download for Free",
+                "align": "center",
+                "link": { "url": "#download", "is_external": false, "nofollow": false },
+                "background_color": "#FFFFFF",
+                "button_text_color": "#00D084",
+                "border_radius": { "unit": "px", "top": "50", "right": "50", "bottom": "50", "left": "50", "isLinked": true },
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": { "unit": "px", "size": 16 },
+                "typography_font_weight": "600",
+                "text_padding": { "unit": "px", "top": "18", "right": "50", "bottom": "18", "left": "50", "isLinked": false },
+                "button_box_shadow_box_shadow": { "horizontal": 0, "vertical": 8, "blur": 30, "spread": 0, "color": "rgba(0, 0, 0, 0.15)" }
+              }
+            },
+            {
+              "id": "ctm5n6o",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Available on iOS and Android. No credit card required.</p>",
+                "align": "center",
+                "text_color": "rgba(255, 255, 255, 0.7)",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": { "unit": "px", "size": 14 },
+                "padding": { "unit": "px", "top": "20", "right": "0", "bottom": "0", "left": "0", "isLinked": false }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

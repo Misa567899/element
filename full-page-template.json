@@ -1,0 +1,2770 @@
+{
+  "title": "FitLife - Fitness App Landing Page",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "template": "elementor_canvas",
+    "padding": {
+      "unit": "px",
+      "top": "0",
+      "right": "0",
+      "bottom": "0",
+      "left": "0",
+      "isLinked": true
+    }
+  },
+  "content": [
+    {
+      "id": "a1b2c3d",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1200
+        },
+        "height": "min-height",
+        "custom_height": {
+          "unit": "vh",
+          "size": 90
+        },
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "30",
+          "bottom": "100",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "e4f5g6h",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "padding": {
+              "unit": "px",
+              "top": "50",
+              "right": "40",
+              "bottom": "50",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "i7j8k9l",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Transform Your Body, Transform Your Life",
+                "header_size": "h1",
+                "title_color": "#1A1A2E",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 56
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.2
+                }
+              }
+            },
+            {
+              "id": "m1n2o3p",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>The #1 fitness app for personalized workouts, real-time tracking, and expert coaching \u2014 all in your pocket.</p>",
+                "text_color": "#6B7280",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.7
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "0",
+                  "bottom": "30",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "q4r5s6t",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Download App",
+                "link": {
+                  "url": "#download",
+                  "is_external": false,
+                  "nofollow": false
+                },
+                "background_color": "#00D084",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "typography_font_weight": "600",
+                "text_padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "40",
+                  "bottom": "16",
+                  "left": "40",
+                  "isLinked": false
+                },
+                "button_box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 4,
+                  "blur": 20,
+                  "spread": 0,
+                  "color": "rgba(0, 208, 132, 0.3)"
+                }
+              }
+            },
+            {
+              "id": "u7v8w9x",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Start Free",
+                "link": {
+                  "url": "#pricing",
+                  "is_external": false,
+                  "nofollow": false
+                },
+                "button_type": "default",
+                "background_color": "transparent",
+                "button_text_color": "#2563EB",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": true
+                },
+                "border_color": "#2563EB",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "typography_font_weight": "600",
+                "text_padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "40",
+                  "bottom": "16",
+                  "left": "40",
+                  "isLinked": false
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "15",
+                  "isLinked": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "y1z2a3b",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "40",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "c4d5e6f",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=600&h=900&fit=crop",
+                  "id": ""
+                },
+                "image_size": "full",
+                "align": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 85
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": true
+                },
+                "image_box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 20,
+                  "blur": 60,
+                  "spread": -10,
+                  "color": "rgba(0, 0, 0, 0.15)"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7h8i9j",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1200
+        },
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "30",
+          "bottom": "100",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#F9FAFB"
+      },
+      "elements": [
+        {
+          "id": "k1l2m3n",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "o4p5q6r",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Everything You Need to Crush Your Goals",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1A1A2E",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 42
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "s7t8u9v",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Our all-in-one fitness platform brings together the best tools to help you train smarter, recover better, and achieve more.</p>",
+                "align": "center",
+                "text_color": "#6B7280",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 17
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "200",
+                  "bottom": "50",
+                  "left": "200",
+                  "isLinked": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w1x2y3z",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1200
+        },
+        "structure": "30",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "30",
+          "bottom": "50",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#F9FAFB"
+      },
+      "elements": [
+        {
+          "id": "a4b5c6d",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "15",
+              "right": "15",
+              "bottom": "15",
+              "left": "15",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "e7f8g9h",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "icon": {
+                  "value": "fas fa-dumbbell",
+                  "library": "fa-solid"
+                },
+                "title_text": "Smart Workout Plans",
+                "description_text": "AI-powered workout plans that adapt to your fitness level, goals, and available equipment for maximum results.",
+                "icon_color": "#00D084",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 40
+                },
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Poppins",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 20
+                },
+                "title_typography_font_weight": "600",
+                "title_color": "#1A1A2E",
+                "description_color": "#6B7280",
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "35",
+                  "right": "30",
+                  "bottom": "35",
+                  "left": "30",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 4,
+                  "blur": 30,
+                  "spread": 0,
+                  "color": "rgba(0, 0, 0, 0.06)"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "i1j2k3l",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "15",
+              "right": "15",
+              "bottom": "15",
+              "left": "15",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "m4n5o6p",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "icon": {
+                  "value": "fas fa-heartbeat",
+                  "library": "fa-solid"
+                },
+                "title_text": "Real-Time Tracking",
+                "description_text": "Monitor your heart rate, calories, distance, and performance metrics in real-time during every workout session.",
+                "icon_color": "#00D084",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 40
+                },
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Poppins",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 20
+                },
+                "title_typography_font_weight": "600",
+                "title_color": "#1A1A2E",
+                "description_color": "#6B7280",
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "35",
+                  "right": "30",
+                  "bottom": "35",
+                  "left": "30",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 4,
+                  "blur": 30,
+                  "spread": 0,
+                  "color": "rgba(0, 0, 0, 0.06)"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "q7r8s9t",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "15",
+              "right": "15",
+              "bottom": "15",
+              "left": "15",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "u1v2w3x",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "icon": {
+                  "value": "fas fa-user-tie",
+                  "library": "fa-solid"
+                },
+                "title_text": "Expert Coaching",
+                "description_text": "Get personalized guidance from certified fitness coaches who help you stay motivated and achieve your goals faster.",
+                "icon_color": "#00D084",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 40
+                },
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Poppins",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 20
+                },
+                "title_typography_font_weight": "600",
+                "title_color": "#1A1A2E",
+                "description_color": "#6B7280",
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "35",
+                  "right": "30",
+                  "bottom": "35",
+                  "left": "30",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 4,
+                  "blur": 30,
+                  "spread": 0,
+                  "color": "rgba(0, 0, 0, 0.06)"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "y4z5a6b",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1200
+        },
+        "structure": "30",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "30",
+          "bottom": "100",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#F9FAFB"
+      },
+      "elements": [
+        {
+          "id": "c7d8e9f",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "15",
+              "right": "15",
+              "bottom": "15",
+              "left": "15",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "g1h2i3j",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "icon": {
+                  "value": "fas fa-apple-alt",
+                  "library": "fa-solid"
+                },
+                "title_text": "Nutrition Guide",
+                "description_text": "Customized meal plans and nutrition tracking to fuel your workouts and help you reach your body composition goals.",
+                "icon_color": "#00D084",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 40
+                },
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Poppins",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 20
+                },
+                "title_typography_font_weight": "600",
+                "title_color": "#1A1A2E",
+                "description_color": "#6B7280",
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "35",
+                  "right": "30",
+                  "bottom": "35",
+                  "left": "30",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 4,
+                  "blur": 30,
+                  "spread": 0,
+                  "color": "rgba(0, 0, 0, 0.06)"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "k4l5m6n",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "15",
+              "right": "15",
+              "bottom": "15",
+              "left": "15",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "o7p8q9r",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "icon": {
+                  "value": "fas fa-chart-line",
+                  "library": "fa-solid"
+                },
+                "title_text": "Progress Analytics",
+                "description_text": "Detailed analytics and visual progress reports that show your improvements over time with actionable insights.",
+                "icon_color": "#00D084",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 40
+                },
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Poppins",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 20
+                },
+                "title_typography_font_weight": "600",
+                "title_color": "#1A1A2E",
+                "description_color": "#6B7280",
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "35",
+                  "right": "30",
+                  "bottom": "35",
+                  "left": "30",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 4,
+                  "blur": 30,
+                  "spread": 0,
+                  "color": "rgba(0, 0, 0, 0.06)"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "s1t2u3v",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "15",
+              "right": "15",
+              "bottom": "15",
+              "left": "15",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "w4x5y6z",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "icon": {
+                  "value": "fas fa-users",
+                  "library": "fa-solid"
+                },
+                "title_text": "Community Support",
+                "description_text": "Join a thriving community of fitness enthusiasts who share tips, celebrate wins, and keep each other accountable.",
+                "icon_color": "#00D084",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 40
+                },
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Poppins",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 20
+                },
+                "title_typography_font_weight": "600",
+                "title_color": "#1A1A2E",
+                "description_color": "#6B7280",
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "35",
+                  "right": "30",
+                  "bottom": "35",
+                  "left": "30",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 4,
+                  "blur": 30,
+                  "spread": 0,
+                  "color": "rgba(0, 0, 0, 0.06)"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ss1a2b3",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1200
+        },
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "30",
+          "bottom": "40",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "ss4c5d6",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "ss7e8f9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Beautifully Designed for You",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1A1A2E",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 42
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "ssg1h2i",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>A sleek, intuitive interface designed to make your fitness journey seamless and enjoyable.</p>",
+                "align": "center",
+                "text_color": "#6B7280",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 17
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "200",
+                  "bottom": "50",
+                  "left": "200",
+                  "isLinked": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ssj3k4l",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1200
+        },
+        "structure": "30",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "30",
+          "bottom": "100",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "ssm5n6o",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "10",
+              "right": "10",
+              "bottom": "10",
+              "left": "10",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "ssp7q8r",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=700&fit=crop",
+                  "id": ""
+                },
+                "image_size": "full",
+                "align": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "image_box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 8,
+                  "blur": 30,
+                  "spread": 0,
+                  "color": "rgba(0, 0, 0, 0.08)"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "sss9t1u",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "10",
+              "right": "10",
+              "bottom": "10",
+              "left": "10",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "ssv2w3x",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=400&h=700&fit=crop",
+                  "id": ""
+                },
+                "image_size": "full",
+                "align": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "image_box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 8,
+                  "blur": 30,
+                  "spread": 0,
+                  "color": "rgba(0, 0, 0, 0.08)"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ssy4z5a",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "10",
+              "right": "10",
+              "bottom": "10",
+              "left": "10",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "ssb6c7d",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&h=700&fit=crop",
+                  "id": ""
+                },
+                "image_size": "full",
+                "align": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "image_box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 8,
+                  "blur": 30,
+                  "spread": 0,
+                  "color": "rgba(0, 0, 0, 0.08)"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wp1a2b3",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1200
+        },
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "30",
+          "bottom": "40",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#F9FAFB"
+      },
+      "elements": [
+        {
+          "id": "wp4c5d6",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "wp7e8f9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Explore Our Workout Programs",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1A1A2E",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 42
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "wpg1h2i",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Choose from a variety of expert-designed programs tailored to every fitness style and goal.</p>",
+                "align": "center",
+                "text_color": "#6B7280",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 17
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "200",
+                  "bottom": "50",
+                  "left": "200",
+                  "isLinked": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wpj3k4l",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1200
+        },
+        "structure": "20",
+        "gap": "extended",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "30",
+          "bottom": "100",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#F9FAFB"
+      },
+      "elements": [
+        {
+          "id": "wpm5n6o",
+          "elType": "column",
+          "settings": {
+            "_column_size": 20,
+            "padding": {
+              "unit": "px",
+              "top": "10",
+              "right": "10",
+              "bottom": "10",
+              "left": "10",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "wpp7q8r",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=400&fit=crop",
+                  "id": ""
+                },
+                "image_size": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "wps9t1u",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Fitness",
+                "header_size": "h4",
+                "title_color": "#1A1A2E",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "typography_font_weight": "600",
+                "padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "15",
+                  "bottom": "5",
+                  "left": "15",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "wpv2w3x",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Full-body workouts for overall strength and endurance.</p>",
+                "text_color": "#6B7280",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "15",
+                  "bottom": "20",
+                  "left": "15",
+                  "isLinked": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "wpy4z5a",
+          "elType": "column",
+          "settings": {
+            "_column_size": 20,
+            "padding": {
+              "unit": "px",
+              "top": "10",
+              "right": "10",
+              "bottom": "10",
+              "left": "10",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "wpb6c7d",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://images.unsplash.com/photo-1461896836934-bd45ba48bba7?w=300&h=400&fit=crop",
+                  "id": ""
+                },
+                "image_size": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "wpe8f9g",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Running",
+                "header_size": "h4",
+                "title_color": "#1A1A2E",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "typography_font_weight": "600",
+                "padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "15",
+                  "bottom": "5",
+                  "left": "15",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "wph1i2j",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>5K to marathon plans with GPS tracking and pacing guides.</p>",
+                "text_color": "#6B7280",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "15",
+                  "bottom": "20",
+                  "left": "15",
+                  "isLinked": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "wpk3l4m",
+          "elType": "column",
+          "settings": {
+            "_column_size": 20,
+            "padding": {
+              "unit": "px",
+              "top": "10",
+              "right": "10",
+              "bottom": "10",
+              "left": "10",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "wpn5o6p",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=300&h=400&fit=crop",
+                  "id": ""
+                },
+                "image_size": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "wpq7r8s",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Gym",
+                "header_size": "h4",
+                "title_color": "#1A1A2E",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "typography_font_weight": "600",
+                "padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "15",
+                  "bottom": "5",
+                  "left": "15",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "wpt9u1v",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Structured gym routines for muscle building and toning.</p>",
+                "text_color": "#6B7280",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "15",
+                  "bottom": "20",
+                  "left": "15",
+                  "isLinked": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "wpw2x3y",
+          "elType": "column",
+          "settings": {
+            "_column_size": 20,
+            "padding": {
+              "unit": "px",
+              "top": "10",
+              "right": "10",
+              "bottom": "10",
+              "left": "10",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "wpz4a5b",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=300&h=400&fit=crop",
+                  "id": ""
+                },
+                "image_size": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "wpc6d7e",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Yoga",
+                "header_size": "h4",
+                "title_color": "#1A1A2E",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "typography_font_weight": "600",
+                "padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "15",
+                  "bottom": "5",
+                  "left": "15",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "wpf8g9h",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Mindful yoga sessions for flexibility, balance, and recovery.</p>",
+                "text_color": "#6B7280",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "15",
+                  "bottom": "20",
+                  "left": "15",
+                  "isLinked": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "wpi1j2k",
+          "elType": "column",
+          "settings": {
+            "_column_size": 20,
+            "padding": {
+              "unit": "px",
+              "top": "10",
+              "right": "10",
+              "bottom": "10",
+              "left": "10",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "wpl3m4n",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://images.unsplash.com/photo-1434682881908-b43d0467b798?w=300&h=400&fit=crop",
+                  "id": ""
+                },
+                "image_size": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "wpo5p6q",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "HIIT",
+                "header_size": "h4",
+                "title_color": "#1A1A2E",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "typography_font_weight": "600",
+                "padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "15",
+                  "bottom": "5",
+                  "left": "15",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "wpr7s8t",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>High-intensity interval training for maximum fat burn.</p>",
+                "text_color": "#6B7280",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "15",
+                  "bottom": "20",
+                  "left": "15",
+                  "isLinked": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st1a2b3",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1200
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "30",
+          "bottom": "80",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "st4c5d6",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25
+          },
+          "elements": [
+            {
+              "id": "st7e8f9",
+              "elType": "widget",
+              "widgetType": "counter",
+              "settings": {
+                "starting_number": 0,
+                "ending_number": 2,
+                "suffix": "M+",
+                "title": "Active Users",
+                "align": "center",
+                "number_color": "#00D084",
+                "number_typography_typography": "custom",
+                "number_typography_font_family": "Poppins",
+                "number_typography_font_size": {
+                  "unit": "px",
+                  "size": 56
+                },
+                "number_typography_font_weight": "700",
+                "title_color": "#6B7280",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Inter",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "stg1h2i",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25
+          },
+          "elements": [
+            {
+              "id": "stj3k4l",
+              "elType": "widget",
+              "widgetType": "counter",
+              "settings": {
+                "starting_number": 0,
+                "ending_number": 500,
+                "suffix": "M+",
+                "title": "Calories Burned",
+                "align": "center",
+                "number_color": "#00D084",
+                "number_typography_typography": "custom",
+                "number_typography_font_family": "Poppins",
+                "number_typography_font_size": {
+                  "unit": "px",
+                  "size": 56
+                },
+                "number_typography_font_weight": "700",
+                "title_color": "#6B7280",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Inter",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "stm5n6o",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25
+          },
+          "elements": [
+            {
+              "id": "stp7q8r",
+              "elType": "widget",
+              "widgetType": "counter",
+              "settings": {
+                "starting_number": 0,
+                "ending_number": 10,
+                "suffix": "M+",
+                "title": "Workout Hours",
+                "align": "center",
+                "number_color": "#00D084",
+                "number_typography_typography": "custom",
+                "number_typography_font_family": "Poppins",
+                "number_typography_font_size": {
+                  "unit": "px",
+                  "size": 56
+                },
+                "number_typography_font_weight": "700",
+                "title_color": "#6B7280",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Inter",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "sts9t1u",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25
+          },
+          "elements": [
+            {
+              "id": "stv2w3x",
+              "elType": "widget",
+              "widgetType": "counter",
+              "settings": {
+                "starting_number": 0,
+                "ending_number": 4.9,
+                "title": "App Rating",
+                "align": "center",
+                "number_color": "#00D084",
+                "number_typography_typography": "custom",
+                "number_typography_font_family": "Poppins",
+                "number_typography_font_size": {
+                  "unit": "px",
+                  "size": 56
+                },
+                "number_typography_font_weight": "700",
+                "title_color": "#6B7280",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Inter",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tm1a2b3",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1200
+        },
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "30",
+          "bottom": "40",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#F9FAFB"
+      },
+      "elements": [
+        {
+          "id": "tm4c5d6",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "tm7e8f9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "What Our Users Say",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1A1A2E",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 42
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "tmg1h2i",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Join thousands of satisfied users who transformed their lives with our app.</p>",
+                "align": "center",
+                "text_color": "#6B7280",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 17
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "200",
+                  "bottom": "50",
+                  "left": "200",
+                  "isLinked": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tmj3k4l",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1200
+        },
+        "structure": "30",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "30",
+          "bottom": "100",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#F9FAFB"
+      },
+      "elements": [
+        {
+          "id": "tmm5n6o",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "15",
+              "right": "15",
+              "bottom": "15",
+              "left": "15",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "tmp7q8r",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: #FFFFFF; border-radius: 16px; padding: 35px; box-shadow: 0 4px 30px rgba(0,0,0,0.06);\"><div style=\"display: flex; align-items: center; margin-bottom: 15px;\"><img src=\"https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop\" style=\"width: 50px; height: 50px; border-radius: 50%; margin-right: 15px;\" /><div><strong style=\"font-family: Poppins; color: #1A1A2E;\">Sarah Johnson</strong><br/><span style=\"font-family: Inter; color: #6B7280; font-size: 14px;\">Lost 30 lbs in 4 months</span></div></div><p style=\"color: #F59E0B; margin-bottom: 10px;\">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p style=\"font-family: Inter; color: #4B5563; font-size: 15px; line-height: 1.7;\">\"This app completely transformed my approach to fitness. The personalized plans and real-time tracking kept me motivated every single day. Best investment in my health!\"</p></div>",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "tms9t1u",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "15",
+              "right": "15",
+              "bottom": "15",
+              "left": "15",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "tmv2w3x",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: #FFFFFF; border-radius: 16px; padding: 35px; box-shadow: 0 4px 30px rgba(0,0,0,0.06);\"><div style=\"display: flex; align-items: center; margin-bottom: 15px;\"><img src=\"https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop\" style=\"width: 50px; height: 50px; border-radius: 50%; margin-right: 15px;\" /><div><strong style=\"font-family: Poppins; color: #1A1A2E;\">Mike Chen</strong><br/><span style=\"font-family: Inter; color: #6B7280; font-size: 14px;\">Marathon runner</span></div></div><p style=\"color: #F59E0B; margin-bottom: 10px;\">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p style=\"font-family: Inter; color: #4B5563; font-size: 15px; line-height: 1.7;\">\"The running programs are incredible. I went from barely finishing a 5K to completing my first marathon. The coaching feature is like having a personal trainer in your pocket.\"</p></div>",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "tmy4z5a",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "15",
+              "right": "15",
+              "bottom": "15",
+              "left": "15",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "tmb6c7d",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: #FFFFFF; border-radius: 16px; padding: 35px; box-shadow: 0 4px 30px rgba(0,0,0,0.06);\"><div style=\"display: flex; align-items: center; margin-bottom: 15px;\"><img src=\"https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&h=60&fit=crop\" style=\"width: 50px; height: 50px; border-radius: 50%; margin-right: 15px;\" /><div><strong style=\"font-family: Poppins; color: #1A1A2E;\">Emily Rodriguez</strong><br/><span style=\"font-family: Inter; color: #6B7280; font-size: 14px;\">Yoga enthusiast</span></div></div><p style=\"color: #F59E0B; margin-bottom: 10px;\">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p style=\"font-family: Inter; color: #4B5563; font-size: 15px; line-height: 1.7;\">\"The yoga programs are beautifully designed. I love how it adapts to my schedule and skill level. The community feature keeps me inspired by connecting with other yogis.\"</p></div>",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pr1a2b3",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1200
+        },
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "30",
+          "bottom": "40",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "pr4c5d6",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "pr7e8f9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Choose Your Plan",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1A1A2E",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 42
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "prg1h2i",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Start free and upgrade when you are ready. No hidden fees, cancel anytime.</p>",
+                "align": "center",
+                "text_color": "#6B7280",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 17
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "200",
+                  "bottom": "50",
+                  "left": "200",
+                  "isLinked": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prj3k4l",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1100
+        },
+        "structure": "30",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "30",
+          "bottom": "100",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "prm5n6o",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "15",
+              "right": "15",
+              "bottom": "15",
+              "left": "15",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "prp7q8r",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: #FFFFFF; border: 2px solid #E5E7EB; border-radius: 20px; padding: 40px 30px; text-align: center;\"><p style=\"font-family: Poppins; font-size: 16px; font-weight: 600; color: #6B7280; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px;\">Basic</p><p style=\"font-family: Poppins; font-size: 48px; font-weight: 700; color: #1A1A2E; margin-bottom: 5px;\">Free</p><p style=\"font-family: Inter; font-size: 15px; color: #6B7280; margin-bottom: 30px;\">Perfect for getting started</p><ul style=\"list-style: none; padding: 0; margin-bottom: 30px; text-align: left;\"><li style=\"font-family: Inter; font-size: 15px; color: #4B5563; padding: 10px 0; border-bottom: 1px solid #F3F4F6;\">&#10003; 5 Workout Plans</li><li style=\"font-family: Inter; font-size: 15px; color: #4B5563; padding: 10px 0; border-bottom: 1px solid #F3F4F6;\">&#10003; Basic Tracking</li><li style=\"font-family: Inter; font-size: 15px; color: #4B5563; padding: 10px 0; border-bottom: 1px solid #F3F4F6;\">&#10003; Community Access</li><li style=\"font-family: Inter; font-size: 15px; color: #9CA3AF; padding: 10px 0; border-bottom: 1px solid #F3F4F6;\">&#10007; Expert Coaching</li><li style=\"font-family: Inter; font-size: 15px; color: #9CA3AF; padding: 10px 0;\">&#10007; Nutrition Plans</li></ul><a href=\"#\" style=\"display: inline-block; width: 100%; padding: 14px 0; background: #F3F4F6; color: #1A1A2E; font-family: Poppins; font-weight: 600; font-size: 15px; text-decoration: none; border-radius: 50px; text-align: center;\">Get Started</a></div>",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "prs9t1u",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "15",
+              "right": "15",
+              "bottom": "15",
+              "left": "15",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "prv2w3x",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: linear-gradient(135deg, #00D084 0%, #00B371 100%); border-radius: 20px; padding: 40px 30px; text-align: center; position: relative; transform: scale(1.05);\"><p style=\"font-family: Poppins; font-size: 12px; font-weight: 600; color: #FFFFFF; background: rgba(255,255,255,0.2); display: inline-block; padding: 4px 16px; border-radius: 50px; margin-bottom: 15px;\">MOST POPULAR</p><p style=\"font-family: Poppins; font-size: 16px; font-weight: 600; color: rgba(255,255,255,0.9); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px;\">Pro</p><p style=\"font-family: Poppins; font-size: 48px; font-weight: 700; color: #FFFFFF; margin-bottom: 5px;\">$9.99<span style=\"font-size: 16px; font-weight: 400;\">/mo</span></p><p style=\"font-family: Inter; font-size: 15px; color: rgba(255,255,255,0.8); margin-bottom: 30px;\">For serious fitness enthusiasts</p><ul style=\"list-style: none; padding: 0; margin-bottom: 30px; text-align: left;\"><li style=\"font-family: Inter; font-size: 15px; color: #FFFFFF; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.2);\">&#10003; Unlimited Workout Plans</li><li style=\"font-family: Inter; font-size: 15px; color: #FFFFFF; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.2);\">&#10003; Advanced Tracking</li><li style=\"font-family: Inter; font-size: 15px; color: #FFFFFF; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.2);\">&#10003; Expert Coaching</li><li style=\"font-family: Inter; font-size: 15px; color: #FFFFFF; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.2);\">&#10003; Nutrition Plans</li><li style=\"font-family: Inter; font-size: 15px; color: rgba(255,255,255,0.5); padding: 10px 0;\">&#10007; 1-on-1 Sessions</li></ul><a href=\"#\" style=\"display: inline-block; width: 100%; padding: 14px 0; background: #FFFFFF; color: #00D084; font-family: Poppins; font-weight: 600; font-size: 15px; text-decoration: none; border-radius: 50px; text-align: center;\">Start Free Trial</a></div>",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "pry4z5a",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "padding": {
+              "unit": "px",
+              "top": "15",
+              "right": "15",
+              "bottom": "15",
+              "left": "15",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "prb6c7d",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"background: #FFFFFF; border: 2px solid #E5E7EB; border-radius: 20px; padding: 40px 30px; text-align: center;\"><p style=\"font-family: Poppins; font-size: 16px; font-weight: 600; color: #6B7280; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px;\">Elite</p><p style=\"font-family: Poppins; font-size: 48px; font-weight: 700; color: #1A1A2E; margin-bottom: 5px;\">$19.99<span style=\"font-size: 16px; font-weight: 400; color: #6B7280;\">/mo</span></p><p style=\"font-family: Inter; font-size: 15px; color: #6B7280; margin-bottom: 30px;\">Complete transformation package</p><ul style=\"list-style: none; padding: 0; margin-bottom: 30px; text-align: left;\"><li style=\"font-family: Inter; font-size: 15px; color: #4B5563; padding: 10px 0; border-bottom: 1px solid #F3F4F6;\">&#10003; Everything in Pro</li><li style=\"font-family: Inter; font-size: 15px; color: #4B5563; padding: 10px 0; border-bottom: 1px solid #F3F4F6;\">&#10003; 1-on-1 Coaching Sessions</li><li style=\"font-family: Inter; font-size: 15px; color: #4B5563; padding: 10px 0; border-bottom: 1px solid #F3F4F6;\">&#10003; Custom Meal Plans</li><li style=\"font-family: Inter; font-size: 15px; color: #4B5563; padding: 10px 0; border-bottom: 1px solid #F3F4F6;\">&#10003; Priority Support</li><li style=\"font-family: Inter; font-size: 15px; color: #4B5563; padding: 10px 0;\">&#10003; Progress Reports</li></ul><a href=\"#\" style=\"display: inline-block; width: 100%; padding: 14px 0; background: #2563EB; color: #FFFFFF; font-family: Poppins; font-weight: 600; font-size: 15px; text-decoration: none; border-radius: 50px; text-align: center;\">Start Free Trial</a></div>",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fq1a2b3",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 800
+        },
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "30",
+          "bottom": "100",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#F9FAFB"
+      },
+      "elements": [
+        {
+          "id": "fq4c5d6",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "fq7e8f9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Frequently Asked Questions",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1A1A2E",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 42
+                },
+                "typography_font_weight": "700",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "50",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "fqg1h2i",
+              "elType": "widget",
+              "widgetType": "accordion",
+              "settings": {
+                "tabs": [
+                  {
+                    "_id": "faq01",
+                    "tab_title": "Is there a free version of the app?",
+                    "tab_content": "Yes! Our Basic plan is completely free and includes 5 workout plans, basic tracking features, and access to our community. You can upgrade to Pro or Elite anytime to unlock advanced features like expert coaching and personalized nutrition plans."
+                  },
+                  {
+                    "_id": "faq02",
+                    "tab_title": "Do I need any equipment to get started?",
+                    "tab_content": "Not at all! We offer a wide range of bodyweight workouts that require no equipment. Our AI adapts your workout plans based on available equipment, whether you are at home, in a gym, or traveling with limited gear."
+                  },
+                  {
+                    "_id": "faq03",
+                    "tab_title": "How does the personalized coaching work?",
+                    "tab_content": "Our Pro plan includes AI-powered coaching that adapts to your progress and provides real-time feedback. The Elite plan adds 1-on-1 video sessions with certified fitness coaches who create custom programs specifically for your goals and body type."
+                  },
+                  {
+                    "_id": "faq04",
+                    "tab_title": "Can I sync with my smartwatch or fitness tracker?",
+                    "tab_content": "Absolutely! We integrate with all major fitness devices including Apple Watch, Fitbit, Garmin, Samsung Galaxy Watch, and more. Your data syncs automatically so you get a complete picture of your fitness journey."
+                  },
+                  {
+                    "_id": "faq05",
+                    "tab_title": "What if I want to cancel my subscription?",
+                    "tab_content": "You can cancel your subscription at any time with no cancellation fees. Your access will continue until the end of your current billing period. We also offer a 14-day money-back guarantee on all paid plans."
+                  },
+                  {
+                    "_id": "faq06",
+                    "tab_title": "Is the app suitable for beginners?",
+                    "tab_content": "Definitely! Our app is designed for all fitness levels from complete beginners to advanced athletes. When you sign up, we assess your current fitness level and create programs that match your ability, gradually increasing intensity as you improve."
+                  }
+                ],
+                "title_color": "#1A1A2E",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Poppins",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "title_typography_font_weight": "500",
+                "content_color": "#6B7280",
+                "content_typography_typography": "custom",
+                "content_typography_font_family": "Inter",
+                "content_typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "border_color": "#E5E7EB",
+                "title_background": "#FFFFFF",
+                "icon_color": "#00D084"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ct1a2b3",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 900
+        },
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "30",
+          "bottom": "100",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "gradient",
+        "background_color": "#00D084",
+        "background_color_b": "#00B371",
+        "background_gradient_angle": {
+          "unit": "deg",
+          "size": 135
+        },
+        "border_radius": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "ct4c5d6",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "ct7e8f9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Ready to Start Your Fitness Journey?",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 42
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "ctg1h2i",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Download the app today and get your first month of Pro features free. Join millions of users who are already transforming their lives.</p>",
+                "align": "center",
+                "text_color": "rgba(255, 255, 255, 0.9)",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.7
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "80",
+                  "bottom": "35",
+                  "left": "80",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "ctj3k4l",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Download for Free",
+                "align": "center",
+                "link": {
+                  "url": "#download",
+                  "is_external": false,
+                  "nofollow": false
+                },
+                "background_color": "#FFFFFF",
+                "button_text_color": "#00D084",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "typography_font_weight": "600",
+                "text_padding": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "50",
+                  "bottom": "18",
+                  "left": "50",
+                  "isLinked": false
+                },
+                "button_box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 8,
+                  "blur": 30,
+                  "spread": 0,
+                  "color": "rgba(0, 0, 0, 0.15)"
+                }
+              }
+            },
+            {
+              "id": "ctm5n6o",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Available on iOS and Android. No credit card required.</p>",
+                "align": "center",
+                "text_color": "rgba(255, 255, 255, 0.7)",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ft1a2b3",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1200
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "30",
+          "bottom": "40",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#1A1A2E"
+      },
+      "elements": [
+        {
+          "id": "ft4c5d6",
+          "elType": "column",
+          "settings": {
+            "_column_size": 30
+          },
+          "elements": [
+            {
+              "id": "ft7e8f9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "FitLife",
+                "header_size": "h3",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "ftg1h2i",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Transform your body, transform your life. The all-in-one fitness app for everyone.</p>",
+                "text_color": "rgba(255, 255, 255, 0.6)",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.7
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "ftj3k4l",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; margin-right: 15px; font-size: 18px;\"><i class=\"fab fa-facebook-f\"></i></a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; margin-right: 15px; font-size: 18px;\"><i class=\"fab fa-twitter\"></i></a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; margin-right: 15px; font-size: 18px;\"><i class=\"fab fa-instagram\"></i></a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; font-size: 18px;\"><i class=\"fab fa-youtube\"></i></a></p>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ftm5n6o",
+          "elType": "column",
+          "settings": {
+            "_column_size": 17
+          },
+          "elements": [
+            {
+              "id": "ftp7q8r",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Product",
+                "header_size": "h5",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "typography_font_weight": "600",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "15",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "fts9t1u",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Features</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Pricing</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Workouts</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Download</a></p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ftv2w3x",
+          "elType": "column",
+          "settings": {
+            "_column_size": 17
+          },
+          "elements": [
+            {
+              "id": "fty4z5a",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Company",
+                "header_size": "h5",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "typography_font_weight": "600",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "15",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "ftb6c7d",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">About Us</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Careers</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Blog</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Press</a></p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fte8f9g",
+          "elType": "column",
+          "settings": {
+            "_column_size": 17
+          },
+          "elements": [
+            {
+              "id": "fth1i2j",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Support",
+                "header_size": "h5",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "typography_font_weight": "600",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "15",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "ftk3l4m",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Help Center</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Contact</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Privacy Policy</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Terms of Service</a></p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ftn5o6p",
+          "elType": "column",
+          "settings": {
+            "_column_size": 19
+          },
+          "elements": [
+            {
+              "id": "ftq7r8s",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Get the App",
+                "header_size": "h5",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "typography_font_weight": "600",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "15",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "ftt9u1v",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">iOS App Store</a><a href=\"#\" style=\"color: rgba(255,255,255,0.6); text-decoration: none; display: block; padding: 5px 0; font-size: 14px;\">Google Play</a></p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ftw2x3y",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "content_width": {
+          "unit": "px",
+          "size": 1200
+        },
+        "padding": {
+          "unit": "px",
+          "top": "30",
+          "right": "30",
+          "bottom": "30",
+          "left": "30",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#1A1A2E",
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "rgba(255, 255, 255, 0.1)"
+      },
+      "elements": [
+        {
+          "id": "ftz4a5b",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "fuc6d7e",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align: center; font-family: Inter; font-size: 14px; color: rgba(255, 255, 255, 0.4);\">&copy; 2024 FitLife. All rights reserved.</p>"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
